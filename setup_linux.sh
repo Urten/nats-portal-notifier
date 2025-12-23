@@ -92,7 +92,7 @@ setup_python_env() {
     log_info "Activating virtual environment and installing dependencies..."
     source "$VENV_DIR/bin/activate"
     $PIP_EXECUTABLE install --upgrade pip
-    $PIP_EXECUTABLE install python-dotenv pyTelegramBotAPI
+    $PIP_EXECUTABLE install -r requirements.txt
 
     log_success "Python environment setup complete"
 }
